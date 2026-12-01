@@ -2,7 +2,7 @@
 
 **Full-Stack Developer · AWS Certified Solutions Architect – Associate** · Business Systems Developer at Prep Doctors · North York, ON, Canada
 
-I build business systems on Node.js, React and PostgreSQL, run them on AWS with Terraform, and do most of my building in **Claude Code**: I write the specs, direct the agent, and review and test every change before it ships. Bilingual: French (native), English (fluent).
+I build business systems on Node.js, React and PostgreSQL, run them on AWS with Terraform, and have built AI-first in **Claude Code** since 2025: I write the specs, direct the agent, and review and test every change before it ships. Bilingual: French (native), English (fluent).
 
 ---
 
@@ -25,7 +25,7 @@ Worked on three live-system migrations completed with no rewrite: Vercel serverl
 
 ### Building with Claude Code
 
-- **Team workflow (Prep Doctors):** I co-developed our Claude Code setup: project instructions and rules, 13 role-scoped agents with tool permissions withheld as a security boundary, 16 workflow commands from PRD writing through UAT to deployment, session hooks that sync the shared config and archive agent run logs, and MCP connections to Playwright, Serena and Linear. Agent-written code goes through the same review and test-gated pull requests as hand-written code, and every automated command stops short of the irreversible step.
+- **Team workflow (Prep Doctors):** I co-developed our Claude Code setup: project instructions and rules, 13 role-scoped agents with tool permissions withheld as a security boundary, 16 workflow commands from PRD writing through UAT to deployment, session hooks that sync the shared config and archive agent run logs, and MCP connections to Playwright, Serena and Linear. Every change goes through review and test-gated pull requests, and every automated command stops short of the irreversible step.
 - **How I work:** requirement → PRD with acceptance criteria → small, reviewable steps → tests and UAT → pull request. Releases ship behind feature flags and dark launches.
 - **Personal:** a job-search web application on AWS, built in Claude Code with its own CLAUDE.md, commands, agents and rules: Express 5 and React, Cognito sign-in with MFA, a Claude agent on Amazon Bedrock AgentCore, CloudFront and EC2, Terraform across two AWS accounts, and keyless GitHub Actions deploys with automatic rollback.
 
